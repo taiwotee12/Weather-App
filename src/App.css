@@ -1,38 +1,49 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background: #e7f2ff;
+  margin: 0;
+  padding: 0;
+}
+
+.weather-container {
+  max-width: 400px;
+  margin: 60px auto;
   text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.weather-container input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #888;
+  border-radius: 6px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.weather-container button {
+  padding: 10px 20px;
+  background: #0077ff;
   color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.weather-container button:hover {
+  background: #005ccc;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.weather-card {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f3f9ff;
+  border-radius: 8px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
 }
